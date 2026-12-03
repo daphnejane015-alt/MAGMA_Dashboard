@@ -1,0 +1,24 @@
+{
+  "resources/css/dashboard.css": {
+    "file": "assets/dashboard-CRjRF5_o.css",
+    "src": "resources/css/dashboard.css",
+    "isEntry": true
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-B-zHqxI8.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  },
+  "resources/js/dashboard.js": {
+    "file": "assets/dashboard-ymepTb4N.js",
+    "name": "dashboard",
+    "src": "resources/js/dashboard.js",
+    "isEntry": true
+  },
+  "resources/sass/app.scss": {
+    "file": "assets/app-IgyIM7qE.css",
+    "src": "resources/sass/app.scss",
+    "isEntry": true
+  }
+}
